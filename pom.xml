@@ -9,6 +9,9 @@
 	<packaging>war</packaging>
 
 	<properties>
+
+		<!-- SonarQube Cloud Configuration -->
+    	<sonar.organization>devsecopsproject420</sonar.organization>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<easybuggy-port>8080</easybuggy-port>
 		<!-- default properties (JDK 1.7 or earlier) -->
